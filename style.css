@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    display: flex;
+    height: 300vh;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+    background: linear-gradient(135deg,#71b7e6,#9b59b6);}
+    
+.contaner{
+    max-width: 700px;
+    width: 100%;
+    background-color: #fff;
+    padding: 25px 30px;
+    position: relative;
+    border-radius: 5px;
+}
+.contaner .heading{
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+}
+.contaner .heading::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    background: linear-gradient(135deg,#71b7e6,#9b59b6);
+    background-color: #9b59b6;
+}
+.contaner form .userdetail{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px o 12px 0;
+}
+form .userdetail .inputbox{
+    margin:20px 0 12px 0;
+    margin-bottom: 15px;
+    width: calc(100% / 2 - 20px);
+}
+.userdetail .inputbox .details{
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.userdetail .inputbox input{
+    height: 45px;
+    width: 100%;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 16px;
+    border: bottom-width 2px ;
+}
+.userdetail .inputbox input:focus,
+.userdetail .inputbox input:valid{
+    /* border-color:#9b59b6; */
+}
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background:#f1f1f1;
+  }
+  select{
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background: #f1f1f1;
+  }
+/* check box */
+.Campus{
+    padding-bottom: 15px;
+}
+  .checkbox-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .checkbox-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .checkbox-item input {
+    margin-right: 5px;
+  }
+
+  /* emil */
+
+  input[type=email], input[type=email] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background:#f1f1f1;
+  }
+  /* Date of Birth */
+
+  input[type=date], input[type=date] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background:#f1f1f1;
+  }
+  input[type=number], input[type=number] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background:#f1f1f1;
+  }
+
+  input[type=submit], input[type=submit] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background: linear-gradient(135deg,#71b7e6,#9b59b6);;
+    color: white;
+  }
+  
